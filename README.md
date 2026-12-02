@@ -25,8 +25,7 @@ Per **Philippine Statistics Authority (PSA) Board Resolution No. 01, Series of 2
 ### Operational Notes & Formula
 * **Alignment with International Standards:** In the operationalization of R&D expenditure, accounting terms such as **PS** (Personal Services), **MOOE** (Maintenance and Other Operating Expenses), and **CO** (Capital Outlay) are used, as these are standard in the Philippine Government setting. These correspond closely to **"intramural expense"** as suggested by the **OECD Frascati Manual**, covering both current costs (labor and other operating costs) and capital costs.
 * **Private Sector Survey Coverage:** For private establishments, the R&D Survey began gathering MOOE in 2003, with the PS component added in 2005.
-* **Formula:**
-  $$\text{R\&D Expenditure} = \text{PS} + \text{MOOE} + \text{CO}$$
+* **Formula:** $\text{R\&D Expenditure} = \text{PS} + \text{MOOE} + \text{CO}$
 
 ---
 
