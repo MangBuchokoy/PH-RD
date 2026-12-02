@@ -61,6 +61,27 @@ Using **DuckDB** to query the remote Hugging Face Parquet file directly and **Pa
 * **Stagnation Far Below the 1.0% UNESCO Target:** UNESCO recommends that developing nations invest at least **1.0% of GDP** in R&D to achieve sustainable, innovation-driven growth. Across nearly two decades of modern GAA records, combined Philippine public R&D appropriations have remained flatlined between **0.16% and 0.20% of GDP** (standing at **0.185% in FY2026**). DOST's entire budget alone accounts for roughly **0.10%–0.11% of GDP**.
 * **Public vs. Total National Spending (GERD):** In years where World Bank / UNESCO UIS national R&D surveys were conducted (such as **0.32% in 2018** and **0.28% in 2020**), actual Gross Domestic Expenditure on R&D (GERD) exceeded GAA appropriations by **0.08% to 0.14% of GDP**. That gap represents R&D funded by private corporations, higher education internal funds, and non-profits. Because private-sector R&D in the Philippines remains modest compared to industrialized peers, weak public R&D investment leaves total national R&D at less than a third of the UNESCO benchmark.
 
+---
+
+## 🎯 The 1.0% R&D-to-GDP Benchmark (UNESCO & SDG 9.5)
+
+### What the 1.0% Benchmark Means
+UNESCO’s science policy guidance has long encouraged countries—especially developing economies—to allocate a minimum of **1.0% of GDP** to R&D as a baseline for building scientific and technological capability. This benchmark is used in global monitoring of **Sustainable Development Goal (SDG) 9.5**, which focuses on enhancing scientific research and upgrading technological capacity, a monitoring role reinforced in the [2026 UNESCO Institute for Statistics (UIS) R&D Data Release](https://www.uis.unesco.org/en/2026-rd-data-release).
+
+### How Global R&D Spending Compares
+* **Low- and Middle-Income Economies:** Many invest well below 1.0% of GDP in R&D.
+* **High-Performing Economies:** Innovation leaders (such as South Korea, Israel, and several EU member states) routinely exceed **3.0%–4.0% of GDP**, according to World Bank and UNESCO-linked datasets.
+* **Denominator Effects (Post-COVID-19):** After the COVID-19 pandemic, several countries experienced mechanical spikes in their R&D-to-GDP ratios caused by shrinking GDP rather than increased funding—highlighting the need for stable, multi-year monetary commitments rather than relying on ratio fluctuations.
+
+### Why UNESCO Uses the 1.0% Guideline
+Rather than a legal mandate, the 1.0% threshold serves as a strategic policy signal across three areas:
+* **Build Scientific Capacity:** Countries below 1.0% often struggle to sustain research institutions, innovation ecosystems, and STEM talent pipelines.
+* **Support Economic Development:** Sustained R&D investment correlates strongly with long-term productivity growth and technological competitiveness.
+* **Track SDG 9.5 Progress:** The 1.0% benchmark helps identify structural gaps in research infrastructure and researcher density.
+
+### Relevance for the Philippines
+UNESCO’s 1.0% benchmark is frequently cited in Philippine science policy discussions and national development plans. Because Philippine R&D intensity has historically remained well below 1.0% (hovering at **0.28% total GERD** and **0.185% public GAA appropriations**), closing this gap remains one of the central benchmarks for transitioning toward an innovation-driven upper-middle-income economy.
+
 ### 3. Top Departments by R&D-Tagged Appropriations (FY2020–FY2026)
 ![Top 10 Departments by R&D Appropriations](charts/03_top_rd_agencies_breakdown.png)
 * **Cumulative Multi-Agency Distribution:** Summing granular R&D appropriations across **FY2020–FY2026** reveals how heavily concentrated public R&D is within three primary engines:
